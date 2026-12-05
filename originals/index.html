@@ -70,6 +70,15 @@ h2{font-size:clamp(30px,4vw,44px)}
 /* levels */
 .levels{margin-top:32px;border-top:1px solid var(--line)}
 .hs-sub{color:var(--muted);margin-top:16px;max-width:58ch}
+.tbl{overflow-x:auto;margin-top:32px}
+.tiers{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
+.tiers th,.tiers td{padding:14px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.tiers thead th{font-family:var(--display);font-size:20px;font-weight:700}
+.tiers tbody th{font-weight:500;color:var(--muted);width:32%}
+.tiers .pick{color:var(--red)}
+.tiers .pick span{display:block;font-family:var(--body);font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.tiers .y{color:var(--red);font-weight:700}
+.tiers .n{color:var(--muted)}
 .lvl{display:grid;grid-template-columns:180px 1fr auto;gap:24px;align-items:baseline;padding-block:22px;border-bottom:1px solid var(--line)}
 .lvl b{font-family:var(--display);font-size:24px;font-weight:700}
 .lvl p{color:var(--muted)}
@@ -140,10 +149,12 @@ footer .wrap{padding-block:28px;color:var(--muted);font-size:14px;border-top:1px
   <section>
     <div class="wrap">
       <h2>Three ways to work together</h2>
-      <div class="levels">
-        <div class="lvl"><b>Core</b><p>You bring the ideas. I shoot, edit and post them. 2-3 posts a week.</p><em>~1 hr/mo of your time</em></div>
-        <div class="lvl"><b>Growth</b><p>I plan and script too, built around what your customers watch. Monthly strategy call.</p><em>~2 hrs/mo</em></div>
-        <div class="lvl"><b>Signature</b><p>Longer shoot, more content on every platform, plus a quarterly campaign.</p><em>~3 hrs/mo</em></div>
+      <div>
+        <div class="tbl"><table class="tiers">
+          <thead><tr><th></th><th>Core</th><th class="pick">Growth<span>Most picked</span></th><th>Signature</th></tr></thead>
+          <tbody><tr><th scope="row">Who films</th><td>You, with my monthly filming guide</td><td>You, with my guide and scripted hooks</td><td>Me, on site</td></tr><tr><th scope="row">Posts a month</th><td>8, feed</td><td>12 + stories</td><td>16-20, every platform</td></tr><tr><th scope="row">Weekly timely post (market recap, this week's news)</th><td class="n">-</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><th scope="row">Link-in-bio page with click tracking</th><td class="n">-</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><th scope="row">Comment-to-DM: everyone who comments gets your link</th><td class="n">-</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><th scope="row">Evergreen backup so your feed never goes quiet</th><td class="n">-</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><th scope="row">Results</th><td>One-page retro with your next guide</td><td>Monthly results call</td><td>Monthly call + quarterly campaign plan</td></tr><tr><th scope="row">Turnaround</th><td>5 business days</td><td>3 business days</td><td>48 hours</td></tr></tbody>
+        </table></div>
+        <p class="hs-sub">Remote by default. Add an on-site shoot day to any plan. Need something faster? Rush edits available.</p>
       </div>
     </div>
   </section>
